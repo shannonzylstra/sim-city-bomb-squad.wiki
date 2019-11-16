@@ -1,8 +1,7 @@
-Welcome to the sim-city-bomb-squad wiki!
+Welcome to the sim-city-bomb-squad to-do list!
 
-# Sim City Bomb Squad To Dos
-
-README: [WDI-SEA/sim-city-bomb-squad](https://github.com/WDI-SEA/sim-city-bomb-squad#javascript-timers-sim-city-bomb-squad)
+> Link to repo: 
+> [WDI-SEA/sim-city-bomb-squad](https://github.com/WDI-SEA/sim-city-bomb-squad#javascript-timers-sim-city-bomb-squad)
 
 ## TO DO
 *Brandi's Whiteboard Notes*
@@ -38,7 +37,7 @@ README: [WDI-SEA/sim-city-bomb-squad](https://github.com/WDI-SEA/sim-city-bomb-s
    - [ ] set win message
    - [ ] cheer & jingle
 
--[X] remove wire events
+- [X] remove wire events
 
 - [X] start game on button click
   - [X] siren
